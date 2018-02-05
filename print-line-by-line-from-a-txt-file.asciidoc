@@ -1,0 +1,25 @@
+```c
+#include <iostream> // for COUT<<
+#include <stdlib.h> // for SYSTEM
+#include <stdio.h> // for SPRINTF
+#include <string.h> // forBZERO
+#include <fstream> // for OFSTREAM OUTFILE
+
+using namespace std;
+char hostname[60];
+string line;
+char *hn;
+
+int main()
+{
+    ifstream hostnames("hostnames.txt");
+    if(hostnames.is_open())
+    {
+        getline(hostnames,line);
+        hn=&line[0];
+        strncpy(hostname,hn,60);
+	cout<<hn<<endl<<hostname<<endl;
+    }
+    return 0;
+}
+```
