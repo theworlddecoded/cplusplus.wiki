@@ -1,2 +1,4 @@
-### c++ series
-https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb
+#### 23-03-2014
+[print line by line from a txt file](https://github.com/theworlddecoded/cplusplus/wiki/print-line-by-line-from-a-txt-file)
+
+***
