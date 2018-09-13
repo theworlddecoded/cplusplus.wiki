@@ -1,3 +1,8 @@
+#### 13-09-2018
+[string to hex string](https://github.com/theworlddecoded/cplusplus/wiki/string-to-hex-string)
+
+***
+
 #### 29-05-2016
 [basic UDP server](https://github.com/theworlddecoded/cplusplus/wiki/basic-UDP-server)
 
