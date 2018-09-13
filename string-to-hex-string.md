@@ -20,6 +20,7 @@ int main()
     ss<<hex<<"\\x"<<int(str[i]);
   }
 
-  cout<<ss.str();
+  string result = ss.str();
+  cout<<result;
   return 0;
 }
