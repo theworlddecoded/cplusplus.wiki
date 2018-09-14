@@ -1,6 +1,6 @@
 ```c++
-
 //require #include <sstream>
+
 string int_to_string(int value)
 {
   ostringstream str;
