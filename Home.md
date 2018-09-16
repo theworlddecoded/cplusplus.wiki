@@ -1,3 +1,8 @@
+#### 16-09-2018
+[how to compile using static libraries](https://github.com/theworlddecoded/cplusplus/wiki/how-to-compile-using-static-libraries)
+
+***
+
 #### 15-09-2018
 [how to compile using c++ 11](How-to-compile-using-c---11)
 
