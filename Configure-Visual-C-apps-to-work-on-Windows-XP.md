@@ -13,3 +13,8 @@ Runtime Library: Multi-threaded (/MT)
 ```
 Precompiled Headers: Not Using Precompiled Headers
 ```
+
+### Configuration Propreties -> General
+```
+Character set: Use Multi-Byte Character Set
+```
