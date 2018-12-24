@@ -14,9 +14,13 @@ Runtime Library: Multi-threaded (/MT)
 Precompiled Headers: Not Using Precompiled Headers
 ```
 
+### Configuration Properties -> C/C++ -> Preprocessor -> Preprocessor Definitions
+```
+_CRT_SECURE_NO_WARNINGS
+```
 
 # Some projects:
-### Configuration Propreties -> General
+### Configuration Propreties -> General -> Character set
 ```
-Character set: Use Multi-Byte Character Set
+Use Unicode Character Set
 ```
