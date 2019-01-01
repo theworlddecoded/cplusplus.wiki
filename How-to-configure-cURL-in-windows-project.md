@@ -13,6 +13,9 @@ nmake /f Makefile.vc mode=static vc=15 debug=no // if you use Release env
 #include "Release/include/curl/curl.h"
 #pragma comment (lib,"Release/lib/libcurl_a.lib")
 ```
+### Use project settings for Additional Dependencies from here
+https://github.com/theworlddecoded/cplusplus/wiki/Configure-Visual-C-apps-to-work-on-Windows-XP
+
 ### Example function:
 ```c++
 void get_content_from_web()
