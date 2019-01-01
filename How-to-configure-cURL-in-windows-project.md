@@ -1,5 +1,5 @@
 ## https://curl.haxx.se/download.html
-### Extract & access winbuild with Prompt:
+### Extract & access winbuild/ folder with Prompt:
 cmd -> x86 Native Tools Command Prompt for VS 2017 -> [ENTER]
 
 ```
